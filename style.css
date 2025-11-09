@@ -1,0 +1,19 @@
+.first{
+    position:fixed;
+    top: 10px;
+
+}
+p{
+    display: block;
+}
+
+.second{
+    position: static;
+    top: 50px;
+}
+.third{
+        position: relative;
+    top: 50px;
+}
+.fourth{    position: static;
+    top: 50px;}
